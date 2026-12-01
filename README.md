@@ -1,2 +1,0 @@
-# Projectcv
-Personal cv website 
